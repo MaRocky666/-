@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  read_timeout: 10s
+  write_timeout: 10s
+
+database:
+  path: "./data/trendpulse.db"
+
+analyzer:
+  weights:
+    growth_rate: 0.40
+    creator_diversity: 0.35
+    velocity: 0.25
+  thresholds:
+    emerging_max_growth: 0.10
+    rising_min_growth: 0.10
+    rising_max_growth: 0.25
+    peaking_min_growth: 0.25
+    peaking_velocity_threshold: -0.5
+    declining_threshold: 0.0
+  burst:
+    high_score_threshold: 70
+    lookback_hours: 6
+    min_data_points: 3
+  sigmoid_steepness: 10.0
+
+seed:
+  trend_count: 8
+  hours_per_trend: 72
+  output_path: "./seeds/data.json"

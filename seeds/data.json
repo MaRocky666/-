@@ -1,0 +1,4702 @@
+{
+  "trends": [
+    {
+      "id": "trend_001",
+      "name": "#穿搭挑战",
+      "type": "hashtag",
+      "category": [
+        "时尚",
+        "生活"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-10T00:00:00Z"
+    },
+    {
+      "id": "trend_002",
+      "name": "#AI绘画",
+      "type": "hashtag",
+      "category": [
+        "科技",
+        "艺术"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-09T00:00:00Z"
+    },
+    {
+      "id": "trend_003",
+      "name": "#夏日饮品",
+      "type": "hashtag",
+      "category": [
+        "美食",
+        "生活"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-08T00:00:00Z"
+    },
+    {
+      "id": "trend_004",
+      "name": "#健身打卡",
+      "type": "hashtag",
+      "category": [
+        "健康",
+        "运动"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-07T00:00:00Z"
+    },
+    {
+      "id": "trend_005",
+      "name": "#宠物日常",
+      "type": "hashtag",
+      "category": [
+        "宠物",
+        "生活"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-06T00:00:00Z"
+    },
+    {
+      "id": "trend_006",
+      "name": "#旅行vlog",
+      "type": "hashtag",
+      "category": [
+        "旅行",
+        "视频"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-05T00:00:00Z"
+    },
+    {
+      "id": "trend_007",
+      "name": "#职场干货",
+      "type": "hashtag",
+      "category": [
+        "职场",
+        "教育"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-04T00:00:00Z"
+    },
+    {
+      "id": "trend_008",
+      "name": "#音乐翻唱",
+      "type": "hashtag",
+      "category": [
+        "音乐",
+        "娱乐"
+      ],
+      "region": "cn",
+      "first_seen": "2026-04-03T00:00:00Z"
+    }
+  ],
+  "signals": [
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 2000,
+      "unique_creators": 666,
+      "avg_views": 20000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 2056,
+      "unique_creators": 685,
+      "avg_views": 20560
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 2113,
+      "unique_creators": 704,
+      "avg_views": 21130
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 2171,
+      "unique_creators": 723,
+      "avg_views": 21710
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 2231,
+      "unique_creators": 743,
+      "avg_views": 22310
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 2292,
+      "unique_creators": 764,
+      "avg_views": 22920
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 2354,
+      "unique_creators": 784,
+      "avg_views": 23540
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 2417,
+      "unique_creators": 805,
+      "avg_views": 24170
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 2481,
+      "unique_creators": 827,
+      "avg_views": 24810
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 2546,
+      "unique_creators": 848,
+      "avg_views": 25460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 2613,
+      "unique_creators": 871,
+      "avg_views": 26130
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 2681,
+      "unique_creators": 893,
+      "avg_views": 26810
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 2750,
+      "unique_creators": 916,
+      "avg_views": 27500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 2820,
+      "unique_creators": 940,
+      "avg_views": 28200
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 2891,
+      "unique_creators": 963,
+      "avg_views": 28910
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 2963,
+      "unique_creators": 987,
+      "avg_views": 29630
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 3037,
+      "unique_creators": 1012,
+      "avg_views": 30370
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 3111,
+      "unique_creators": 1037,
+      "avg_views": 31110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 3187,
+      "unique_creators": 1062,
+      "avg_views": 31870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 3264,
+      "unique_creators": 1088,
+      "avg_views": 32640
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 3342,
+      "unique_creators": 1114,
+      "avg_views": 33420
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 3421,
+      "unique_creators": 1140,
+      "avg_views": 34210
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 3502,
+      "unique_creators": 1167,
+      "avg_views": 35020
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 3583,
+      "unique_creators": 1194,
+      "avg_views": 35830
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 3666,
+      "unique_creators": 1222,
+      "avg_views": 36660
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 3750,
+      "unique_creators": 1250,
+      "avg_views": 37500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 3835,
+      "unique_creators": 1278,
+      "avg_views": 38350
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 3921,
+      "unique_creators": 1307,
+      "avg_views": 39210
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 4009,
+      "unique_creators": 1336,
+      "avg_views": 40090
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 4097,
+      "unique_creators": 1365,
+      "avg_views": 40970
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 4187,
+      "unique_creators": 1395,
+      "avg_views": 41870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 4278,
+      "unique_creators": 1426,
+      "avg_views": 42780
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 4370,
+      "unique_creators": 1456,
+      "avg_views": 43700
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 4463,
+      "unique_creators": 1487,
+      "avg_views": 44630
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 4557,
+      "unique_creators": 1519,
+      "avg_views": 45570
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 4653,
+      "unique_creators": 1551,
+      "avg_views": 46530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 4750,
+      "unique_creators": 1583,
+      "avg_views": 47500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 4847,
+      "unique_creators": 1615,
+      "avg_views": 48470
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 4946,
+      "unique_creators": 1648,
+      "avg_views": 49460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 5046,
+      "unique_creators": 1682,
+      "avg_views": 50460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 5148,
+      "unique_creators": 1716,
+      "avg_views": 51480
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 5250,
+      "unique_creators": 1750,
+      "avg_views": 52500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 5354,
+      "unique_creators": 1784,
+      "avg_views": 53540
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 5458,
+      "unique_creators": 1819,
+      "avg_views": 54580
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 5564,
+      "unique_creators": 1854,
+      "avg_views": 55640
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 5671,
+      "unique_creators": 1890,
+      "avg_views": 56710
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 5780,
+      "unique_creators": 1926,
+      "avg_views": 57800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 5889,
+      "unique_creators": 1963,
+      "avg_views": 58890
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 5999,
+      "unique_creators": 1999,
+      "avg_views": 59990
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 6111,
+      "unique_creators": 2037,
+      "avg_views": 61110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 6224,
+      "unique_creators": 2074,
+      "avg_views": 62240
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 6338,
+      "unique_creators": 2112,
+      "avg_views": 63380
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 6453,
+      "unique_creators": 2151,
+      "avg_views": 64530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 6570,
+      "unique_creators": 2190,
+      "avg_views": 65700
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 6687,
+      "unique_creators": 2229,
+      "avg_views": 66870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 6806,
+      "unique_creators": 2268,
+      "avg_views": 68060
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 6925,
+      "unique_creators": 2308,
+      "avg_views": 69250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 7046,
+      "unique_creators": 2348,
+      "avg_views": 70460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 7168,
+      "unique_creators": 2389,
+      "avg_views": 71680
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 7292,
+      "unique_creators": 2430,
+      "avg_views": 72920
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 7416,
+      "unique_creators": 2472,
+      "avg_views": 74160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 7542,
+      "unique_creators": 2514,
+      "avg_views": 75420
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 7668,
+      "unique_creators": 2556,
+      "avg_views": 76680
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 7796,
+      "unique_creators": 2598,
+      "avg_views": 77960
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 7925,
+      "unique_creators": 2641,
+      "avg_views": 79250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 8056,
+      "unique_creators": 2685,
+      "avg_views": 80560
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 8187,
+      "unique_creators": 2729,
+      "avg_views": 81870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 8320,
+      "unique_creators": 2773,
+      "avg_views": 83200
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 8453,
+      "unique_creators": 2817,
+      "avg_views": 84530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 8588,
+      "unique_creators": 2862,
+      "avg_views": 85880
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 8724,
+      "unique_creators": 2908,
+      "avg_views": 87240
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_001",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 8861,
+      "unique_creators": 2953,
+      "avg_views": 88610
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 500,
+      "unique_creators": 125,
+      "avg_views": 4000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 503,
+      "unique_creators": 125,
+      "avg_views": 4024
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 506,
+      "unique_creators": 126,
+      "avg_views": 4048
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 510,
+      "unique_creators": 127,
+      "avg_views": 4080
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 513,
+      "unique_creators": 128,
+      "avg_views": 4104
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 517,
+      "unique_creators": 129,
+      "avg_views": 4136
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 520,
+      "unique_creators": 130,
+      "avg_views": 4160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 524,
+      "unique_creators": 131,
+      "avg_views": 4192
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 527,
+      "unique_creators": 131,
+      "avg_views": 4216
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 531,
+      "unique_creators": 132,
+      "avg_views": 4248
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 534,
+      "unique_creators": 133,
+      "avg_views": 4272
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 538,
+      "unique_creators": 134,
+      "avg_views": 4304
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 541,
+      "unique_creators": 135,
+      "avg_views": 4328
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 545,
+      "unique_creators": 136,
+      "avg_views": 4360
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 548,
+      "unique_creators": 137,
+      "avg_views": 4384
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 552,
+      "unique_creators": 138,
+      "avg_views": 4416
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 555,
+      "unique_creators": 138,
+      "avg_views": 4440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 559,
+      "unique_creators": 139,
+      "avg_views": 4472
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 562,
+      "unique_creators": 140,
+      "avg_views": 4496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 565,
+      "unique_creators": 141,
+      "avg_views": 4520
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 569,
+      "unique_creators": 142,
+      "avg_views": 4552
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 572,
+      "unique_creators": 143,
+      "avg_views": 4576
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 576,
+      "unique_creators": 144,
+      "avg_views": 4608
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 579,
+      "unique_creators": 144,
+      "avg_views": 4632
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 583,
+      "unique_creators": 145,
+      "avg_views": 4664
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 586,
+      "unique_creators": 146,
+      "avg_views": 4688
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 590,
+      "unique_creators": 147,
+      "avg_views": 4720
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 593,
+      "unique_creators": 148,
+      "avg_views": 4744
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 597,
+      "unique_creators": 149,
+      "avg_views": 4776
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 600,
+      "unique_creators": 150,
+      "avg_views": 4800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 604,
+      "unique_creators": 151,
+      "avg_views": 4832
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 607,
+      "unique_creators": 151,
+      "avg_views": 4856
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 611,
+      "unique_creators": 152,
+      "avg_views": 4888
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 614,
+      "unique_creators": 153,
+      "avg_views": 4912
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 618,
+      "unique_creators": 154,
+      "avg_views": 4944
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 621,
+      "unique_creators": 155,
+      "avg_views": 4968
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 625,
+      "unique_creators": 156,
+      "avg_views": 5000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 628,
+      "unique_creators": 157,
+      "avg_views": 5024
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 631,
+      "unique_creators": 157,
+      "avg_views": 5048
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 635,
+      "unique_creators": 158,
+      "avg_views": 5080
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 638,
+      "unique_creators": 159,
+      "avg_views": 5104
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 642,
+      "unique_creators": 160,
+      "avg_views": 5136
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 645,
+      "unique_creators": 161,
+      "avg_views": 5160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 649,
+      "unique_creators": 162,
+      "avg_views": 5192
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 652,
+      "unique_creators": 163,
+      "avg_views": 5216
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 656,
+      "unique_creators": 164,
+      "avg_views": 5248
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 659,
+      "unique_creators": 164,
+      "avg_views": 5272
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 663,
+      "unique_creators": 165,
+      "avg_views": 5304
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 666,
+      "unique_creators": 166,
+      "avg_views": 5328
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 670,
+      "unique_creators": 167,
+      "avg_views": 5360
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 673,
+      "unique_creators": 168,
+      "avg_views": 5384
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 677,
+      "unique_creators": 169,
+      "avg_views": 5416
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 680,
+      "unique_creators": 170,
+      "avg_views": 5440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 684,
+      "unique_creators": 171,
+      "avg_views": 5472
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 687,
+      "unique_creators": 171,
+      "avg_views": 5496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 690,
+      "unique_creators": 172,
+      "avg_views": 5520
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 694,
+      "unique_creators": 173,
+      "avg_views": 5552
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 697,
+      "unique_creators": 174,
+      "avg_views": 5576
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 701,
+      "unique_creators": 175,
+      "avg_views": 5608
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 704,
+      "unique_creators": 176,
+      "avg_views": 5632
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 708,
+      "unique_creators": 177,
+      "avg_views": 5664
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 711,
+      "unique_creators": 177,
+      "avg_views": 5688
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 715,
+      "unique_creators": 178,
+      "avg_views": 5720
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 718,
+      "unique_creators": 179,
+      "avg_views": 5744
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 722,
+      "unique_creators": 180,
+      "avg_views": 5776
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 725,
+      "unique_creators": 181,
+      "avg_views": 5800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 729,
+      "unique_creators": 182,
+      "avg_views": 5832
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 732,
+      "unique_creators": 183,
+      "avg_views": 5856
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 736,
+      "unique_creators": 184,
+      "avg_views": 5888
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 739,
+      "unique_creators": 184,
+      "avg_views": 5912
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 743,
+      "unique_creators": 185,
+      "avg_views": 5944
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_002",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 746,
+      "unique_creators": 186,
+      "avg_views": 5968
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 19500,
+      "unique_creators": 3900,
+      "avg_views": 117000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 19437,
+      "unique_creators": 3887,
+      "avg_views": 116622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 19375,
+      "unique_creators": 3875,
+      "avg_views": 116250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 19312,
+      "unique_creators": 3862,
+      "avg_views": 115872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 19250,
+      "unique_creators": 3850,
+      "avg_views": 115500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 19187,
+      "unique_creators": 3837,
+      "avg_views": 115122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 19125,
+      "unique_creators": 3825,
+      "avg_views": 114750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 19062,
+      "unique_creators": 3812,
+      "avg_views": 114372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 19000,
+      "unique_creators": 3800,
+      "avg_views": 114000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 18937,
+      "unique_creators": 3787,
+      "avg_views": 113622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 18875,
+      "unique_creators": 3775,
+      "avg_views": 113250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 18812,
+      "unique_creators": 3762,
+      "avg_views": 112872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 18750,
+      "unique_creators": 3750,
+      "avg_views": 112500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 18687,
+      "unique_creators": 3737,
+      "avg_views": 112122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 18625,
+      "unique_creators": 3725,
+      "avg_views": 111750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 18562,
+      "unique_creators": 3712,
+      "avg_views": 111372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 18500,
+      "unique_creators": 3700,
+      "avg_views": 111000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 18437,
+      "unique_creators": 3687,
+      "avg_views": 110622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 18375,
+      "unique_creators": 3675,
+      "avg_views": 110250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 18312,
+      "unique_creators": 3662,
+      "avg_views": 109872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 18250,
+      "unique_creators": 3650,
+      "avg_views": 109500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 18187,
+      "unique_creators": 3637,
+      "avg_views": 109122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 18125,
+      "unique_creators": 3625,
+      "avg_views": 108750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 18062,
+      "unique_creators": 3612,
+      "avg_views": 108372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 18000,
+      "unique_creators": 3600,
+      "avg_views": 108000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 17937,
+      "unique_creators": 3587,
+      "avg_views": 107622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 17875,
+      "unique_creators": 3575,
+      "avg_views": 107250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 17812,
+      "unique_creators": 3562,
+      "avg_views": 106872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 17750,
+      "unique_creators": 3550,
+      "avg_views": 106500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 17687,
+      "unique_creators": 3537,
+      "avg_views": 106122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 17625,
+      "unique_creators": 3525,
+      "avg_views": 105750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 17562,
+      "unique_creators": 3512,
+      "avg_views": 105372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 17500,
+      "unique_creators": 3500,
+      "avg_views": 105000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 17437,
+      "unique_creators": 3487,
+      "avg_views": 104622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 17375,
+      "unique_creators": 3475,
+      "avg_views": 104250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 17312,
+      "unique_creators": 3462,
+      "avg_views": 103872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 17250,
+      "unique_creators": 3450,
+      "avg_views": 103500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 17187,
+      "unique_creators": 3437,
+      "avg_views": 103122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 17125,
+      "unique_creators": 3425,
+      "avg_views": 102750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 17062,
+      "unique_creators": 3412,
+      "avg_views": 102372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 17000,
+      "unique_creators": 3400,
+      "avg_views": 102000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 16937,
+      "unique_creators": 3387,
+      "avg_views": 101622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 16875,
+      "unique_creators": 3375,
+      "avg_views": 101250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 16812,
+      "unique_creators": 3362,
+      "avg_views": 100872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 16750,
+      "unique_creators": 3350,
+      "avg_views": 100500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 16687,
+      "unique_creators": 3337,
+      "avg_views": 100122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 16625,
+      "unique_creators": 3325,
+      "avg_views": 99750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 16562,
+      "unique_creators": 3312,
+      "avg_views": 99372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 16500,
+      "unique_creators": 3300,
+      "avg_views": 99000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 16437,
+      "unique_creators": 3287,
+      "avg_views": 98622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 16374,
+      "unique_creators": 3274,
+      "avg_views": 98244
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 14749,
+      "unique_creators": 2949,
+      "avg_views": 88494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 14333,
+      "unique_creators": 2866,
+      "avg_views": 85998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 13916,
+      "unique_creators": 2783,
+      "avg_views": 83496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 13499,
+      "unique_creators": 2699,
+      "avg_views": 80994
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 13083,
+      "unique_creators": 2616,
+      "avg_views": 78498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 12666,
+      "unique_creators": 2533,
+      "avg_views": 75996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 12250,
+      "unique_creators": 2450,
+      "avg_views": 73500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 11833,
+      "unique_creators": 2366,
+      "avg_views": 70998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 11416,
+      "unique_creators": 2283,
+      "avg_views": 68496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 10999,
+      "unique_creators": 2199,
+      "avg_views": 65994
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 10583,
+      "unique_creators": 2116,
+      "avg_views": 63498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 10166,
+      "unique_creators": 2033,
+      "avg_views": 60996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 9749,
+      "unique_creators": 1949,
+      "avg_views": 58494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 9333,
+      "unique_creators": 1866,
+      "avg_views": 55998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 8916,
+      "unique_creators": 1783,
+      "avg_views": 53496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 8500,
+      "unique_creators": 1700,
+      "avg_views": 51000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 8083,
+      "unique_creators": 1616,
+      "avg_views": 48498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 7666,
+      "unique_creators": 1533,
+      "avg_views": 45996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 7249,
+      "unique_creators": 1449,
+      "avg_views": 43494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 6833,
+      "unique_creators": 1366,
+      "avg_views": 40998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_003",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 6416,
+      "unique_creators": 1283,
+      "avg_views": 38496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 10000,
+      "unique_creators": 1666,
+      "avg_views": 50000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 9888,
+      "unique_creators": 1648,
+      "avg_views": 49440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 9777,
+      "unique_creators": 1629,
+      "avg_views": 48885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 9666,
+      "unique_creators": 1611,
+      "avg_views": 48330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 9555,
+      "unique_creators": 1592,
+      "avg_views": 47775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 9444,
+      "unique_creators": 1574,
+      "avg_views": 47220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 9333,
+      "unique_creators": 1555,
+      "avg_views": 46665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 9222,
+      "unique_creators": 1537,
+      "avg_views": 46110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 9111,
+      "unique_creators": 1518,
+      "avg_views": 45555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 9000,
+      "unique_creators": 1500,
+      "avg_views": 45000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 8888,
+      "unique_creators": 1481,
+      "avg_views": 44440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 8777,
+      "unique_creators": 1462,
+      "avg_views": 43885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 8666,
+      "unique_creators": 1444,
+      "avg_views": 43330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 8555,
+      "unique_creators": 1425,
+      "avg_views": 42775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 8444,
+      "unique_creators": 1407,
+      "avg_views": 42220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 8333,
+      "unique_creators": 1388,
+      "avg_views": 41665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 8222,
+      "unique_creators": 1370,
+      "avg_views": 41110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 8111,
+      "unique_creators": 1351,
+      "avg_views": 40555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 8000,
+      "unique_creators": 1333,
+      "avg_views": 40000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 7888,
+      "unique_creators": 1314,
+      "avg_views": 39440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 7777,
+      "unique_creators": 1296,
+      "avg_views": 38885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 7666,
+      "unique_creators": 1277,
+      "avg_views": 38330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 7555,
+      "unique_creators": 1259,
+      "avg_views": 37775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 7444,
+      "unique_creators": 1240,
+      "avg_views": 37220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 7333,
+      "unique_creators": 1222,
+      "avg_views": 36665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 7222,
+      "unique_creators": 1203,
+      "avg_views": 36110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 7111,
+      "unique_creators": 1185,
+      "avg_views": 35555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 7000,
+      "unique_creators": 1166,
+      "avg_views": 35000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 6888,
+      "unique_creators": 1148,
+      "avg_views": 34440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 6777,
+      "unique_creators": 1129,
+      "avg_views": 33885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 6666,
+      "unique_creators": 1111,
+      "avg_views": 33330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 6555,
+      "unique_creators": 1092,
+      "avg_views": 32775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 6444,
+      "unique_creators": 1074,
+      "avg_views": 32220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 6333,
+      "unique_creators": 1055,
+      "avg_views": 31665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 6222,
+      "unique_creators": 1037,
+      "avg_views": 31110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 6111,
+      "unique_creators": 1018,
+      "avg_views": 30555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 6000,
+      "unique_creators": 1000,
+      "avg_views": 30000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 5888,
+      "unique_creators": 981,
+      "avg_views": 29440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 5777,
+      "unique_creators": 962,
+      "avg_views": 28885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 5666,
+      "unique_creators": 944,
+      "avg_views": 28330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 5555,
+      "unique_creators": 925,
+      "avg_views": 27775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 5444,
+      "unique_creators": 907,
+      "avg_views": 27220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 5333,
+      "unique_creators": 888,
+      "avg_views": 26665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 5222,
+      "unique_creators": 870,
+      "avg_views": 26110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 5111,
+      "unique_creators": 851,
+      "avg_views": 25555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 5000,
+      "unique_creators": 833,
+      "avg_views": 25000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 4888,
+      "unique_creators": 814,
+      "avg_views": 24440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 4777,
+      "unique_creators": 796,
+      "avg_views": 23885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 4666,
+      "unique_creators": 777,
+      "avg_views": 23330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 4555,
+      "unique_creators": 759,
+      "avg_views": 22775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 4444,
+      "unique_creators": 740,
+      "avg_views": 22220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 4333,
+      "unique_creators": 722,
+      "avg_views": 21665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 4222,
+      "unique_creators": 703,
+      "avg_views": 21110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 4111,
+      "unique_creators": 685,
+      "avg_views": 20555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 3999,
+      "unique_creators": 666,
+      "avg_views": 19995
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 3888,
+      "unique_creators": 648,
+      "avg_views": 19440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 3777,
+      "unique_creators": 629,
+      "avg_views": 18885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 3666,
+      "unique_creators": 611,
+      "avg_views": 18330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 3555,
+      "unique_creators": 592,
+      "avg_views": 17775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 3444,
+      "unique_creators": 574,
+      "avg_views": 17220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 3333,
+      "unique_creators": 555,
+      "avg_views": 16665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 3222,
+      "unique_creators": 537,
+      "avg_views": 16110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 3111,
+      "unique_creators": 518,
+      "avg_views": 15555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 2999,
+      "unique_creators": 499,
+      "avg_views": 14995
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 2888,
+      "unique_creators": 481,
+      "avg_views": 14440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 2777,
+      "unique_creators": 462,
+      "avg_views": 13885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 2666,
+      "unique_creators": 444,
+      "avg_views": 13330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 2555,
+      "unique_creators": 425,
+      "avg_views": 12775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 2444,
+      "unique_creators": 407,
+      "avg_views": 12220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 2333,
+      "unique_creators": 388,
+      "avg_views": 11665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 2222,
+      "unique_creators": 370,
+      "avg_views": 11110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_004",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 2111,
+      "unique_creators": 351,
+      "avg_views": 10555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 2000,
+      "unique_creators": 666,
+      "avg_views": 20000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 2056,
+      "unique_creators": 685,
+      "avg_views": 20560
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 2113,
+      "unique_creators": 704,
+      "avg_views": 21130
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 2171,
+      "unique_creators": 723,
+      "avg_views": 21710
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 2231,
+      "unique_creators": 743,
+      "avg_views": 22310
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 2292,
+      "unique_creators": 764,
+      "avg_views": 22920
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 2354,
+      "unique_creators": 784,
+      "avg_views": 23540
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 2417,
+      "unique_creators": 805,
+      "avg_views": 24170
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 2481,
+      "unique_creators": 827,
+      "avg_views": 24810
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 2546,
+      "unique_creators": 848,
+      "avg_views": 25460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 2613,
+      "unique_creators": 871,
+      "avg_views": 26130
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 2681,
+      "unique_creators": 893,
+      "avg_views": 26810
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 2750,
+      "unique_creators": 916,
+      "avg_views": 27500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 2820,
+      "unique_creators": 940,
+      "avg_views": 28200
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 2891,
+      "unique_creators": 963,
+      "avg_views": 28910
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 2963,
+      "unique_creators": 987,
+      "avg_views": 29630
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 3037,
+      "unique_creators": 1012,
+      "avg_views": 30370
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 3111,
+      "unique_creators": 1037,
+      "avg_views": 31110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 3187,
+      "unique_creators": 1062,
+      "avg_views": 31870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 3264,
+      "unique_creators": 1088,
+      "avg_views": 32640
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 3342,
+      "unique_creators": 1114,
+      "avg_views": 33420
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 3421,
+      "unique_creators": 1140,
+      "avg_views": 34210
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 3502,
+      "unique_creators": 1167,
+      "avg_views": 35020
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 3583,
+      "unique_creators": 1194,
+      "avg_views": 35830
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 3666,
+      "unique_creators": 1222,
+      "avg_views": 36660
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 3750,
+      "unique_creators": 1250,
+      "avg_views": 37500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 3835,
+      "unique_creators": 1278,
+      "avg_views": 38350
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 3921,
+      "unique_creators": 1307,
+      "avg_views": 39210
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 4009,
+      "unique_creators": 1336,
+      "avg_views": 40090
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 4097,
+      "unique_creators": 1365,
+      "avg_views": 40970
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 4187,
+      "unique_creators": 1395,
+      "avg_views": 41870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 4278,
+      "unique_creators": 1426,
+      "avg_views": 42780
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 4370,
+      "unique_creators": 1456,
+      "avg_views": 43700
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 4463,
+      "unique_creators": 1487,
+      "avg_views": 44630
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 4557,
+      "unique_creators": 1519,
+      "avg_views": 45570
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 4653,
+      "unique_creators": 1551,
+      "avg_views": 46530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 4750,
+      "unique_creators": 1583,
+      "avg_views": 47500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 4847,
+      "unique_creators": 1615,
+      "avg_views": 48470
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 4946,
+      "unique_creators": 1648,
+      "avg_views": 49460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 5046,
+      "unique_creators": 1682,
+      "avg_views": 50460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 5148,
+      "unique_creators": 1716,
+      "avg_views": 51480
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 5250,
+      "unique_creators": 1750,
+      "avg_views": 52500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 5354,
+      "unique_creators": 1784,
+      "avg_views": 53540
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 5458,
+      "unique_creators": 1819,
+      "avg_views": 54580
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 5564,
+      "unique_creators": 1854,
+      "avg_views": 55640
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 5671,
+      "unique_creators": 1890,
+      "avg_views": 56710
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 5780,
+      "unique_creators": 1926,
+      "avg_views": 57800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 5889,
+      "unique_creators": 1963,
+      "avg_views": 58890
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 5999,
+      "unique_creators": 1999,
+      "avg_views": 59990
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 6111,
+      "unique_creators": 2037,
+      "avg_views": 61110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 6224,
+      "unique_creators": 2074,
+      "avg_views": 62240
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 6338,
+      "unique_creators": 2112,
+      "avg_views": 63380
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 6453,
+      "unique_creators": 2151,
+      "avg_views": 64530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 6570,
+      "unique_creators": 2190,
+      "avg_views": 65700
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 6687,
+      "unique_creators": 2229,
+      "avg_views": 66870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 6806,
+      "unique_creators": 2268,
+      "avg_views": 68060
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 6925,
+      "unique_creators": 2308,
+      "avg_views": 69250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 7046,
+      "unique_creators": 2348,
+      "avg_views": 70460
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 7168,
+      "unique_creators": 2389,
+      "avg_views": 71680
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 7292,
+      "unique_creators": 2430,
+      "avg_views": 72920
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 7416,
+      "unique_creators": 2472,
+      "avg_views": 74160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 7542,
+      "unique_creators": 2514,
+      "avg_views": 75420
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 7668,
+      "unique_creators": 2556,
+      "avg_views": 76680
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 7796,
+      "unique_creators": 2598,
+      "avg_views": 77960
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 7925,
+      "unique_creators": 2641,
+      "avg_views": 79250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 8056,
+      "unique_creators": 2685,
+      "avg_views": 80560
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 8187,
+      "unique_creators": 2729,
+      "avg_views": 81870
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 8320,
+      "unique_creators": 2773,
+      "avg_views": 83200
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 8453,
+      "unique_creators": 2817,
+      "avg_views": 84530
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 8588,
+      "unique_creators": 2862,
+      "avg_views": 85880
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 8724,
+      "unique_creators": 2908,
+      "avg_views": 87240
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_005",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 8861,
+      "unique_creators": 2953,
+      "avg_views": 88610
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 500,
+      "unique_creators": 125,
+      "avg_views": 4000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 503,
+      "unique_creators": 125,
+      "avg_views": 4024
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 506,
+      "unique_creators": 126,
+      "avg_views": 4048
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 510,
+      "unique_creators": 127,
+      "avg_views": 4080
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 513,
+      "unique_creators": 128,
+      "avg_views": 4104
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 517,
+      "unique_creators": 129,
+      "avg_views": 4136
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 520,
+      "unique_creators": 130,
+      "avg_views": 4160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 524,
+      "unique_creators": 131,
+      "avg_views": 4192
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 527,
+      "unique_creators": 131,
+      "avg_views": 4216
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 531,
+      "unique_creators": 132,
+      "avg_views": 4248
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 534,
+      "unique_creators": 133,
+      "avg_views": 4272
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 538,
+      "unique_creators": 134,
+      "avg_views": 4304
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 541,
+      "unique_creators": 135,
+      "avg_views": 4328
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 545,
+      "unique_creators": 136,
+      "avg_views": 4360
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 548,
+      "unique_creators": 137,
+      "avg_views": 4384
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 552,
+      "unique_creators": 138,
+      "avg_views": 4416
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 555,
+      "unique_creators": 138,
+      "avg_views": 4440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 559,
+      "unique_creators": 139,
+      "avg_views": 4472
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 562,
+      "unique_creators": 140,
+      "avg_views": 4496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 565,
+      "unique_creators": 141,
+      "avg_views": 4520
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 569,
+      "unique_creators": 142,
+      "avg_views": 4552
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 572,
+      "unique_creators": 143,
+      "avg_views": 4576
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 576,
+      "unique_creators": 144,
+      "avg_views": 4608
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 579,
+      "unique_creators": 144,
+      "avg_views": 4632
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 583,
+      "unique_creators": 145,
+      "avg_views": 4664
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 586,
+      "unique_creators": 146,
+      "avg_views": 4688
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 590,
+      "unique_creators": 147,
+      "avg_views": 4720
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 593,
+      "unique_creators": 148,
+      "avg_views": 4744
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 597,
+      "unique_creators": 149,
+      "avg_views": 4776
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 600,
+      "unique_creators": 150,
+      "avg_views": 4800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 604,
+      "unique_creators": 151,
+      "avg_views": 4832
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 607,
+      "unique_creators": 151,
+      "avg_views": 4856
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 611,
+      "unique_creators": 152,
+      "avg_views": 4888
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 614,
+      "unique_creators": 153,
+      "avg_views": 4912
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 618,
+      "unique_creators": 154,
+      "avg_views": 4944
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 621,
+      "unique_creators": 155,
+      "avg_views": 4968
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 625,
+      "unique_creators": 156,
+      "avg_views": 5000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 628,
+      "unique_creators": 157,
+      "avg_views": 5024
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 631,
+      "unique_creators": 157,
+      "avg_views": 5048
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 635,
+      "unique_creators": 158,
+      "avg_views": 5080
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 638,
+      "unique_creators": 159,
+      "avg_views": 5104
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 642,
+      "unique_creators": 160,
+      "avg_views": 5136
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 645,
+      "unique_creators": 161,
+      "avg_views": 5160
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 649,
+      "unique_creators": 162,
+      "avg_views": 5192
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 652,
+      "unique_creators": 163,
+      "avg_views": 5216
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 656,
+      "unique_creators": 164,
+      "avg_views": 5248
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 659,
+      "unique_creators": 164,
+      "avg_views": 5272
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 663,
+      "unique_creators": 165,
+      "avg_views": 5304
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 666,
+      "unique_creators": 166,
+      "avg_views": 5328
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 670,
+      "unique_creators": 167,
+      "avg_views": 5360
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 673,
+      "unique_creators": 168,
+      "avg_views": 5384
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 677,
+      "unique_creators": 169,
+      "avg_views": 5416
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 680,
+      "unique_creators": 170,
+      "avg_views": 5440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 684,
+      "unique_creators": 171,
+      "avg_views": 5472
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 687,
+      "unique_creators": 171,
+      "avg_views": 5496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 690,
+      "unique_creators": 172,
+      "avg_views": 5520
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 694,
+      "unique_creators": 173,
+      "avg_views": 5552
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 697,
+      "unique_creators": 174,
+      "avg_views": 5576
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 701,
+      "unique_creators": 175,
+      "avg_views": 5608
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 704,
+      "unique_creators": 176,
+      "avg_views": 5632
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 708,
+      "unique_creators": 177,
+      "avg_views": 5664
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 711,
+      "unique_creators": 177,
+      "avg_views": 5688
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 715,
+      "unique_creators": 178,
+      "avg_views": 5720
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 718,
+      "unique_creators": 179,
+      "avg_views": 5744
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 722,
+      "unique_creators": 180,
+      "avg_views": 5776
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 725,
+      "unique_creators": 181,
+      "avg_views": 5800
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 729,
+      "unique_creators": 182,
+      "avg_views": 5832
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 732,
+      "unique_creators": 183,
+      "avg_views": 5856
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 736,
+      "unique_creators": 184,
+      "avg_views": 5888
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 739,
+      "unique_creators": 184,
+      "avg_views": 5912
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 743,
+      "unique_creators": 185,
+      "avg_views": 5944
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_006",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 746,
+      "unique_creators": 186,
+      "avg_views": 5968
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 19500,
+      "unique_creators": 3900,
+      "avg_views": 117000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 19437,
+      "unique_creators": 3887,
+      "avg_views": 116622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 19375,
+      "unique_creators": 3875,
+      "avg_views": 116250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 19312,
+      "unique_creators": 3862,
+      "avg_views": 115872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 19250,
+      "unique_creators": 3850,
+      "avg_views": 115500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 19187,
+      "unique_creators": 3837,
+      "avg_views": 115122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 19125,
+      "unique_creators": 3825,
+      "avg_views": 114750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 19062,
+      "unique_creators": 3812,
+      "avg_views": 114372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 19000,
+      "unique_creators": 3800,
+      "avg_views": 114000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 18937,
+      "unique_creators": 3787,
+      "avg_views": 113622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 18875,
+      "unique_creators": 3775,
+      "avg_views": 113250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 18812,
+      "unique_creators": 3762,
+      "avg_views": 112872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 18750,
+      "unique_creators": 3750,
+      "avg_views": 112500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 18687,
+      "unique_creators": 3737,
+      "avg_views": 112122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 18625,
+      "unique_creators": 3725,
+      "avg_views": 111750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 18562,
+      "unique_creators": 3712,
+      "avg_views": 111372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 18500,
+      "unique_creators": 3700,
+      "avg_views": 111000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 18437,
+      "unique_creators": 3687,
+      "avg_views": 110622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 18375,
+      "unique_creators": 3675,
+      "avg_views": 110250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 18312,
+      "unique_creators": 3662,
+      "avg_views": 109872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 18250,
+      "unique_creators": 3650,
+      "avg_views": 109500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 18187,
+      "unique_creators": 3637,
+      "avg_views": 109122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 18125,
+      "unique_creators": 3625,
+      "avg_views": 108750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 18062,
+      "unique_creators": 3612,
+      "avg_views": 108372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 18000,
+      "unique_creators": 3600,
+      "avg_views": 108000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 17937,
+      "unique_creators": 3587,
+      "avg_views": 107622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 17875,
+      "unique_creators": 3575,
+      "avg_views": 107250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 17812,
+      "unique_creators": 3562,
+      "avg_views": 106872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 17750,
+      "unique_creators": 3550,
+      "avg_views": 106500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 17687,
+      "unique_creators": 3537,
+      "avg_views": 106122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 17625,
+      "unique_creators": 3525,
+      "avg_views": 105750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 17562,
+      "unique_creators": 3512,
+      "avg_views": 105372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 17500,
+      "unique_creators": 3500,
+      "avg_views": 105000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 17437,
+      "unique_creators": 3487,
+      "avg_views": 104622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 17375,
+      "unique_creators": 3475,
+      "avg_views": 104250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 17312,
+      "unique_creators": 3462,
+      "avg_views": 103872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 17250,
+      "unique_creators": 3450,
+      "avg_views": 103500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 17187,
+      "unique_creators": 3437,
+      "avg_views": 103122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 17125,
+      "unique_creators": 3425,
+      "avg_views": 102750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 17062,
+      "unique_creators": 3412,
+      "avg_views": 102372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 17000,
+      "unique_creators": 3400,
+      "avg_views": 102000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 16937,
+      "unique_creators": 3387,
+      "avg_views": 101622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 16875,
+      "unique_creators": 3375,
+      "avg_views": 101250
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 16812,
+      "unique_creators": 3362,
+      "avg_views": 100872
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 16750,
+      "unique_creators": 3350,
+      "avg_views": 100500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 16687,
+      "unique_creators": 3337,
+      "avg_views": 100122
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 16625,
+      "unique_creators": 3325,
+      "avg_views": 99750
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 16562,
+      "unique_creators": 3312,
+      "avg_views": 99372
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 16500,
+      "unique_creators": 3300,
+      "avg_views": 99000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 16437,
+      "unique_creators": 3287,
+      "avg_views": 98622
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 16374,
+      "unique_creators": 3274,
+      "avg_views": 98244
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 14749,
+      "unique_creators": 2949,
+      "avg_views": 88494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 14333,
+      "unique_creators": 2866,
+      "avg_views": 85998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 13916,
+      "unique_creators": 2783,
+      "avg_views": 83496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 13499,
+      "unique_creators": 2699,
+      "avg_views": 80994
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 13083,
+      "unique_creators": 2616,
+      "avg_views": 78498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 12666,
+      "unique_creators": 2533,
+      "avg_views": 75996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 12250,
+      "unique_creators": 2450,
+      "avg_views": 73500
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 11833,
+      "unique_creators": 2366,
+      "avg_views": 70998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 11416,
+      "unique_creators": 2283,
+      "avg_views": 68496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 10999,
+      "unique_creators": 2199,
+      "avg_views": 65994
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 10583,
+      "unique_creators": 2116,
+      "avg_views": 63498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 10166,
+      "unique_creators": 2033,
+      "avg_views": 60996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 9749,
+      "unique_creators": 1949,
+      "avg_views": 58494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 9333,
+      "unique_creators": 1866,
+      "avg_views": 55998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 8916,
+      "unique_creators": 1783,
+      "avg_views": 53496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 8500,
+      "unique_creators": 1700,
+      "avg_views": 51000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 8083,
+      "unique_creators": 1616,
+      "avg_views": 48498
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 7666,
+      "unique_creators": 1533,
+      "avg_views": 45996
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 7249,
+      "unique_creators": 1449,
+      "avg_views": 43494
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 6833,
+      "unique_creators": 1366,
+      "avg_views": 40998
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_007",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 6416,
+      "unique_creators": 1283,
+      "avg_views": 38496
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T01:00:00Z",
+      "usage_count": 10000,
+      "unique_creators": 1666,
+      "avg_views": 50000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T02:00:00Z",
+      "usage_count": 9888,
+      "unique_creators": 1648,
+      "avg_views": 49440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T03:00:00Z",
+      "usage_count": 9777,
+      "unique_creators": 1629,
+      "avg_views": 48885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T04:00:00Z",
+      "usage_count": 9666,
+      "unique_creators": 1611,
+      "avg_views": 48330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T05:00:00Z",
+      "usage_count": 9555,
+      "unique_creators": 1592,
+      "avg_views": 47775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T06:00:00Z",
+      "usage_count": 9444,
+      "unique_creators": 1574,
+      "avg_views": 47220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T07:00:00Z",
+      "usage_count": 9333,
+      "unique_creators": 1555,
+      "avg_views": 46665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T08:00:00Z",
+      "usage_count": 9222,
+      "unique_creators": 1537,
+      "avg_views": 46110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T09:00:00Z",
+      "usage_count": 9111,
+      "unique_creators": 1518,
+      "avg_views": 45555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T10:00:00Z",
+      "usage_count": 9000,
+      "unique_creators": 1500,
+      "avg_views": 45000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T11:00:00Z",
+      "usage_count": 8888,
+      "unique_creators": 1481,
+      "avg_views": 44440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T12:00:00Z",
+      "usage_count": 8777,
+      "unique_creators": 1462,
+      "avg_views": 43885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T13:00:00Z",
+      "usage_count": 8666,
+      "unique_creators": 1444,
+      "avg_views": 43330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T14:00:00Z",
+      "usage_count": 8555,
+      "unique_creators": 1425,
+      "avg_views": 42775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T15:00:00Z",
+      "usage_count": 8444,
+      "unique_creators": 1407,
+      "avg_views": 42220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T16:00:00Z",
+      "usage_count": 8333,
+      "unique_creators": 1388,
+      "avg_views": 41665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T17:00:00Z",
+      "usage_count": 8222,
+      "unique_creators": 1370,
+      "avg_views": 41110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T18:00:00Z",
+      "usage_count": 8111,
+      "unique_creators": 1351,
+      "avg_views": 40555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T19:00:00Z",
+      "usage_count": 8000,
+      "unique_creators": 1333,
+      "avg_views": 40000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T20:00:00Z",
+      "usage_count": 7888,
+      "unique_creators": 1314,
+      "avg_views": 39440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T21:00:00Z",
+      "usage_count": 7777,
+      "unique_creators": 1296,
+      "avg_views": 38885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T22:00:00Z",
+      "usage_count": 7666,
+      "unique_creators": 1277,
+      "avg_views": 38330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-07T23:00:00Z",
+      "usage_count": 7555,
+      "unique_creators": 1259,
+      "avg_views": 37775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T00:00:00Z",
+      "usage_count": 7444,
+      "unique_creators": 1240,
+      "avg_views": 37220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T01:00:00Z",
+      "usage_count": 7333,
+      "unique_creators": 1222,
+      "avg_views": 36665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T02:00:00Z",
+      "usage_count": 7222,
+      "unique_creators": 1203,
+      "avg_views": 36110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T03:00:00Z",
+      "usage_count": 7111,
+      "unique_creators": 1185,
+      "avg_views": 35555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T04:00:00Z",
+      "usage_count": 7000,
+      "unique_creators": 1166,
+      "avg_views": 35000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T05:00:00Z",
+      "usage_count": 6888,
+      "unique_creators": 1148,
+      "avg_views": 34440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T06:00:00Z",
+      "usage_count": 6777,
+      "unique_creators": 1129,
+      "avg_views": 33885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T07:00:00Z",
+      "usage_count": 6666,
+      "unique_creators": 1111,
+      "avg_views": 33330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T08:00:00Z",
+      "usage_count": 6555,
+      "unique_creators": 1092,
+      "avg_views": 32775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T09:00:00Z",
+      "usage_count": 6444,
+      "unique_creators": 1074,
+      "avg_views": 32220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T10:00:00Z",
+      "usage_count": 6333,
+      "unique_creators": 1055,
+      "avg_views": 31665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T11:00:00Z",
+      "usage_count": 6222,
+      "unique_creators": 1037,
+      "avg_views": 31110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T12:00:00Z",
+      "usage_count": 6111,
+      "unique_creators": 1018,
+      "avg_views": 30555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T13:00:00Z",
+      "usage_count": 6000,
+      "unique_creators": 1000,
+      "avg_views": 30000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T14:00:00Z",
+      "usage_count": 5888,
+      "unique_creators": 981,
+      "avg_views": 29440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T15:00:00Z",
+      "usage_count": 5777,
+      "unique_creators": 962,
+      "avg_views": 28885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T16:00:00Z",
+      "usage_count": 5666,
+      "unique_creators": 944,
+      "avg_views": 28330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T17:00:00Z",
+      "usage_count": 5555,
+      "unique_creators": 925,
+      "avg_views": 27775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T18:00:00Z",
+      "usage_count": 5444,
+      "unique_creators": 907,
+      "avg_views": 27220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T19:00:00Z",
+      "usage_count": 5333,
+      "unique_creators": 888,
+      "avg_views": 26665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T20:00:00Z",
+      "usage_count": 5222,
+      "unique_creators": 870,
+      "avg_views": 26110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T21:00:00Z",
+      "usage_count": 5111,
+      "unique_creators": 851,
+      "avg_views": 25555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T22:00:00Z",
+      "usage_count": 5000,
+      "unique_creators": 833,
+      "avg_views": 25000
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-08T23:00:00Z",
+      "usage_count": 4888,
+      "unique_creators": 814,
+      "avg_views": 24440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T00:00:00Z",
+      "usage_count": 4777,
+      "unique_creators": 796,
+      "avg_views": 23885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T01:00:00Z",
+      "usage_count": 4666,
+      "unique_creators": 777,
+      "avg_views": 23330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T02:00:00Z",
+      "usage_count": 4555,
+      "unique_creators": 759,
+      "avg_views": 22775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T03:00:00Z",
+      "usage_count": 4444,
+      "unique_creators": 740,
+      "avg_views": 22220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T04:00:00Z",
+      "usage_count": 4333,
+      "unique_creators": 722,
+      "avg_views": 21665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T05:00:00Z",
+      "usage_count": 4222,
+      "unique_creators": 703,
+      "avg_views": 21110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T06:00:00Z",
+      "usage_count": 4111,
+      "unique_creators": 685,
+      "avg_views": 20555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T07:00:00Z",
+      "usage_count": 3999,
+      "unique_creators": 666,
+      "avg_views": 19995
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T08:00:00Z",
+      "usage_count": 3888,
+      "unique_creators": 648,
+      "avg_views": 19440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T09:00:00Z",
+      "usage_count": 3777,
+      "unique_creators": 629,
+      "avg_views": 18885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T10:00:00Z",
+      "usage_count": 3666,
+      "unique_creators": 611,
+      "avg_views": 18330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T11:00:00Z",
+      "usage_count": 3555,
+      "unique_creators": 592,
+      "avg_views": 17775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T12:00:00Z",
+      "usage_count": 3444,
+      "unique_creators": 574,
+      "avg_views": 17220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T13:00:00Z",
+      "usage_count": 3333,
+      "unique_creators": 555,
+      "avg_views": 16665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T14:00:00Z",
+      "usage_count": 3222,
+      "unique_creators": 537,
+      "avg_views": 16110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T15:00:00Z",
+      "usage_count": 3111,
+      "unique_creators": 518,
+      "avg_views": 15555
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T16:00:00Z",
+      "usage_count": 2999,
+      "unique_creators": 499,
+      "avg_views": 14995
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T17:00:00Z",
+      "usage_count": 2888,
+      "unique_creators": 481,
+      "avg_views": 14440
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T18:00:00Z",
+      "usage_count": 2777,
+      "unique_creators": 462,
+      "avg_views": 13885
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T19:00:00Z",
+      "usage_count": 2666,
+      "unique_creators": 444,
+      "avg_views": 13330
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T20:00:00Z",
+      "usage_count": 2555,
+      "unique_creators": 425,
+      "avg_views": 12775
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T21:00:00Z",
+      "usage_count": 2444,
+      "unique_creators": 407,
+      "avg_views": 12220
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T22:00:00Z",
+      "usage_count": 2333,
+      "unique_creators": 388,
+      "avg_views": 11665
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-09T23:00:00Z",
+      "usage_count": 2222,
+      "unique_creators": 370,
+      "avg_views": 11110
+    },
+    {
+      "id": 0,
+      "trend_id": "trend_008",
+      "timestamp": "2026-04-10T00:00:00Z",
+      "usage_count": 2111,
+      "unique_creators": 351,
+      "avg_views": 10555
+    }
+  ]
+}
